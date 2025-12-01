@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fa5e43;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #fff;
+    line-height: 1.4;
+}
+
+.wrap {
+    width: 1280px;
+    margin: 40px auto;
+    background-color: #ffd9ce;
+    border-radius: 15px;
+    padding: 40px 60px 60px 60px;
+    position: relative;
+}
+
+header {
+    background-color: #fa5e43;
+    width: 620px;
+    padding: 15px 0;
+    border-radius: 0 0 20px 20px;
+    color: white;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+.nav-menu li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.nav-menu li a:hover {
+    color: #003ee6;
+}
+
+main {
+    display: flex;
+    gap: 60px;
+    margin-top: 80px;
+}
+
+.intro {
+    flex: 1;
+    min-width: 280px;
+}
+
+.intro h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #0d4bcc;
+    margin-bottom: 25px;
+    line-height: 1.1;
+}
+
+.profile-pic {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 6px solid white;
+}
+
+.profile-pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.info {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.speech-bubble {
+    background-color: #87acff;
+    color: white;
+    padding: 18px 25px;
+    border-radius: 25px 25px 25px 25px;
+    position: relative;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    font-size: 13px;
+}
+
+.label {
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    color: #315dd5;
+}
+
+.about-me::before {
+    content: "";
+    position: absolute;
+    top: 37px;
+    left: -40px;
+    width: 0;
+    height: 0;
+    border-top: 20px solid transparent;
+    border-bottom: 20px solid transparent;
+    border-right: 40px solid #87acff;
+}
+
+.experience {
+    border-radius: 25px;
+}
+
+.experience ul {
+    list-style: disc inside;
+    margin-left: 0;
+    padding-left: 15px;
+}
+
+.experience ul li {
+    margin-bottom: 6px;
+}
+
+.education {
+    border-radius: 25px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.edu-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: transparent;
+}
+
+.circle-label {
+    background-color: #0047e6;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+    border-radius: 50%;
+    padding: 14px 17px;
+    display: inline-block;
+    min-width: 48px;
+    text-align: center;
+    box-shadow: 0 0 5px rgba(0, 71, 230, 0.8);
+}
+
+.edu-item p {
+    color: white;
+    font-weight: 400;
+    font-size: 13px;
+}
+
+@keyframes fadeInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    0% {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.intro {
+    animation: fadeInLeft 1s ease forwards;
+}
+
+.info > .speech-bubble {
+    opacity: 0;
+    animation: fadeInRight 1s ease forwards;
+    animation-delay: 0.5s;
+}
+
+.info > .speech-bubble:nth-child(2) {
+    animation-delay: 0.8s;
+}
+
+.info > .speech-bubble:nth-child(3) {
+    animation-delay: 1.1s;
+}
+
+.circle-label {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.circle-label:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 12px rgba(0, 71, 230, 0.9);
+}
